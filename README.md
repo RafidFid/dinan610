@@ -1,24 +1,3 @@
-✨
-V2 Tersedia Sekarang! UI yang didesain ulang · Lebih banyak fitur · Performa lebih cepat
-Tingkatkan ke V2 →
-
-✕
-logo generator markdown profil github
-Generator README Profil GitHub
-Beri bintang pada repositori ini
-24507
-Fork di GitHub
-8399
-
-kembali ke edit
-
-copy-markdown
-
-unduh markdown
-
-unduh cadangan
-
-pratinjau
 <h1 align="center">Hai 👋, Saya Rafid Dinan</h1>
 <h3 align="center">Mahasiswa Pengembang Front End dari Indonesia</h3>
 
@@ -44,30 +23,3 @@ pratinjau
 <p> <img align="center" src="https://github-readme-stats.vercel.app/api?username=dinan610&show_icons=true&locale=en" alt="dinan610" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dinan610&" alt="dinan610" /></p>
-
-Dukungan  🙏
-Apakah Anda menggunakan alat ini dan merasa puas dengannya untuk membuat Profil GitHub Anda?
-Dukungan Anda yang baik hati membantu menjaga agar perangkat lunak sumber terbuka seperti ini tetap gratis untuk orang lain.
-tweet profil github generator readme
-Ungkapkan perasaanmu kepada dunia menggunakan alat ini. Bagikan dengan orang lain di Twitter.
-Tip 💰
-Belikan ko-fi untuk rahuldkjain
-Belikan saya ko-fi
-Donasi untuk rahuldkjain melalui PayPal
-Belikan rahuldkjain Kopi
-Belikan aku kopi
-logo generator markdown profil github
-Generator README Profil GitHub
-Halaman
-Addons
-Dukungan
-Tentang
-Lainnya
-Github
-Rilis
-Masalah
-Permintaan Tarik
-Bergabung dengan Komunitas
-Discord komunitas
-Dikembangkan di India 🇮🇳
-Belikan saya kopi.
