@@ -1,55 +1,18 @@
-<div align="center">
+# 💫 About Me:
+# About Me 👋<br><br>Halo! Nama saya **Rafid**, seorang siswa kelas 11 jurusan **Rekayasa Perangkat Lunak (RPL) di SMK Negeri 1 Banjar**.<br><br>Saya memiliki ketertarikan di bidang teknologi dan pengembangan website. Saat ini saya terus belajar dan mengembangkan kemampuan dalam dunia pemrograman, khususnya pengembangan Front-End.<br><br>Cita-cita saya adalah menjadi seorang **Front-End Developer** profesional yang mampu menciptakan website modern, interaktif, responsif, dan memiliki tampilan menarik.<br><br>Saya percaya bahwa setiap proses belajar adalah langkah menuju masa depan yang lebih baik. 🚀
 
-  <!-- Header Animated Text / Banner -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61DAFB&center=true&vcenter=true&width=500&lines=Hai+%F0%9F%90%8B%2C+Saya+Rafid+Dinan;Aspiring+Front+End+Developer;Building+Modern+%26+Responsive+Web" alt="Typing SVG" />
-  </a>
 
-  <p><i>"Fokus membangun tampilan web yang interaktif, responsif, dan nyaman untuk pengguna."</i></p>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/fidddx969) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rafid-dinan-a2a463389/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@fidzxyyy) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Rafid Dinan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dinanrafid66@gmail.com) 
 
-  <!-- Visitor Counter -->
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=dinan610&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Views" />
-  </p>
-
-</div>
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=dinan610&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=dinan610&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=dinan610&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=dinan610&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 🚀 Tentang Saya
-- 👋 **Nama:** Rafid Dinan
-- 🎓 **Pendidikan:** Siswa SMK
-- 💻 **Bidang Utama:** **Front End Web Development**
-- 🌱 **Sedang Dipelajari:** React.js, Tailwind CSS, dan UI/UX Web
-- 🎯 **Tujuan:** Menjadi Front End Developer profesional yang handal menciptakan aplikasi web modern
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <!-- Frontend Core -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF" alt="Vuetify" />
-  <br>
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</p>
-
----
-
-### 🌐 Hubungi Saya
-
-<p align="left">
-  <a href="https://linkedin.com/in/rafid-dinan-a2a463389" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/fidddx969" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
